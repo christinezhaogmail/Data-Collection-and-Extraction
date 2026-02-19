@@ -1,4 +1,4 @@
-# Week 2 Homework: Data Collection & Extraction
+# Data Collection & Extraction
 
 This repository contains implementations for all four modules of the Week 2 homework assignment, focusing on data collection, OCR, ASR, and data cleaning.
 
