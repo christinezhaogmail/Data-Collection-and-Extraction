@@ -5,7 +5,7 @@ This repository contains implementations for all four modules of the Week 2 home
 ## Project Structure
 
 ```
-Homework2-Submission/homework/
+Data-Collection-and-Extraction/homework/
 ├── module1_scraper/       # arXiv paper scraper
 │   └── arxiv_scraper.py
 ├── module2_pdf_ocr/       # PDF to text OCR
